@@ -1,0 +1,14 @@
+.app-layout {
+  display: flex;
+}
+
+.main-content {
+  margin-left: 230px;
+  width: calc(100% - 230px);
+  background: #f5f6fa;
+  min-height: 100vh;
+}
+
+.page-content {
+  padding: 20px;
+}

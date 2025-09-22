@@ -1,0 +1,37 @@
+.opportunity-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  margin-bottom: 20px;
+}
+
+.opportunity-card h6 {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1a237e;
+  margin-bottom: 10px;
+}
+
+.opportunity-card p {
+  font-size: 13px;
+  margin: 4px 0;
+  color: #333;
+}
+
+.opportunity-card b {
+  color: #555;
+}
+
+.opportunity-card .btn {
+  margin-top: 10px;
+  background: #1a73e8;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.opportunity-card .btn:hover {
+  background: #0c47a1;
+}

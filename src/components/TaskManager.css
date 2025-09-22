@@ -1,0 +1,30 @@
+.task-manager {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.task-manager h6 {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1a237e;
+  margin-bottom: 15px;
+}
+
+.task-manager .form-group {
+  margin-bottom: 12px;
+}
+
+.task-manager label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #555;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.task-manager input {
+  font-size: 13px;
+  border-radius: 6px;
+}

@@ -1,0 +1,30 @@
+.stage-tabs {
+  display: flex;
+  justify-content: flex-start;
+  margin: 20px 0;
+  overflow-x: auto;
+  gap: 5px;
+}
+
+.stage-tab {
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: 1px solid #ddd;
+  background: #f8f9fa;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.3s;
+  white-space: nowrap;
+}
+
+.stage-tab.active {
+  background: #1a73e8;
+  color: #fff;
+  font-weight: 500;
+  border-color: #1a73e8;
+}
+
+.stage-tab:hover {
+  background: #e8f0fe;
+  border-color: #1a73e8;
+}

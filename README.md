@@ -1,12 +1,37 @@
-# React + Vite
+# IDIMS Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is the frontend React application for the **IDIMS** project. It uses **React.js**, **React Router v6**, and **React Icons**. The app includes authentication, protected routes, and a sidebar layout.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## Expanding the ESLint configuration
+- Login & Register pages
+- Protected routes using `ProtectedRoute`
+- Dashboard and other modules
+- Sidebar navigation with icons
+- Fully modular and scalable React architecture
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## Tech Stack
+
+- **Frontend:** React.js, React Router v6, React Icons
+- **Styling:** CSS
+- **State Management:** React Context API (AuthContext)
+- **Routing:** BrowserRouter, Routes, ProtectedRoute
+
+---
+
+## Getting Started
+
+Follow these steps to run the project locally:
+
+### 1. Clone the repository
+```bash
+git clone https://github.com/Uniqueone1968/idims-frontend.git
+cd idims-frontend
+
+### 2. Write Below commands one by one
+npm install
+npm run dev

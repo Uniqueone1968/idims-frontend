@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-    baseURL: "http://idims-assignment.local/api", // Laravel API URL
+    baseURL: "http://localhost:8000/api", // Laravel API URL
 });
 
 API.interceptors.request.use((config) => {

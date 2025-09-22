@@ -2,7 +2,7 @@
 import axios from "axios";
 
 const API_PUBLIC = axios.create({
-    baseURL: "http://idims-assignment.local/api",
+    baseURL: "http://localhost:8000/api",
     withCredentials: false,
 });
 
